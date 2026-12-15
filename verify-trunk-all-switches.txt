@@ -1,0 +1,69 @@
+SW-1(config)#do sh int trunk
+Port        Mode         Encapsulation  Status        Native vlan
+Fa0/1       on           802.1q         trunking      1
+Fa0/2       on           802.1q         trunking      1
+Fa0/3       on           802.1q         trunking      1
+
+Port        Vlans allowed on trunk
+Fa0/1       10,20
+Fa0/2       10,20
+Fa0/3       10,20
+
+Port        Vlans allowed and active in management domain
+Fa0/1       10,20
+Fa0/2       10,20
+Fa0/3       10,20
+
+Port        Vlans in spanning tree forwarding state and not pruned
+Fa0/1       10,20
+Fa0/2       10,20
+Fa0/3       10,20
+
+SW-1(config)#
+
+
+
+SW-2(config)#do sh int trunk
+Port        Mode         Encapsulation  Status        Native vlan
+Fa0/1       on           802.1q         trunking      1
+Fa0/2       on           802.1q         trunking      1
+Fa0/3       on           802.1q         trunking      1
+
+Port        Vlans allowed on trunk
+Fa0/1       10,20
+Fa0/2       10,20
+Fa0/3       10,20
+
+Port        Vlans allowed and active in management domain
+Fa0/1       10,20
+Fa0/2       10,20
+Fa0/3       10,20
+
+Port        Vlans in spanning tree forwarding state and not pruned
+Fa0/1       none
+Fa0/2       none
+Fa0/3       10,20
+
+SW-2(config)#
+
+SW-3(config)#do sh int trunk
+Port        Mode         Encapsulation  Status        Native vlan
+Fa0/1       on           802.1q         trunking      1
+Fa0/2       on           802.1q         trunking      1
+
+Port        Vlans allowed on trunk
+Fa0/1       10,20
+Fa0/2       10,20
+
+Port        Vlans allowed and active in management domain
+Fa0/1       10,20
+Fa0/2       10,20
+
+Port        Vlans in spanning tree forwarding state and not pruned
+Fa0/1       10,20
+Fa0/2       10,20
+
+SW-3(config)#
+
+
+
