@@ -18,9 +18,9 @@ Dokumentasi lab jaringan Layer 2 menggunakan **Cisco Packet Tracer** yang mengim
 
 | Hostname | Peran Spanning Tree (STP) | Bridge Priority | MAC Address | File Konfigurasi |
 | :--- | :--- | :--- | :--- | :--- |
-| **SW-1** | **Root Bridge Primary** | `24576` (`24586` VLAN 10) | `0010.11C9.554C` | [`configs/SW-1.txt`](configs/SW-1.txt) |
-| **SW-2** | **Root Bridge Secondary** | `28672` (`28682` VLAN 10) | `0030.A301.A1EE` | [`configs/SW-2.txt`](configs/SW-2.txt) |
-| **SW-3** | **Non-Root Switch** | `32768` (`32778` VLAN 10) | `000C.CF73.6174` | [`configs/SW-3.txt`](configs/SW-3.txt) |
+| **SW-1** | **Root Bridge Primary** | `24576` (`24586` VLAN 10) | `0010.11C9.554C` | [`configs/sw-1-running-config.txt`](configs/sw-1-running-config.txt) |
+| **SW-2** | **Root Bridge Secondary** | `28672` (`28682` VLAN 10) | `0030.A301.A1EE` | [`configs/sw-2-running-config.txt`](configs/sw-2-running-config.txt) |
+| **SW-3** | **Non-Root Switch** | `32768` (`32778` VLAN 10) | `000C.CF73.6174` | [`configs/sw-3-running-config.txt`](configs/sw-3-running-config.txt) |
 
 ### B. End Devices & Segmentasi VLAN
 
